@@ -1,31 +1,40 @@
+# Sensors BLE Simulator - V1.0.1
 
-# Sensors BLE Simulator – V1.0.0
-
-Windows Bluetooth Low Energy (BLE) sensor simulator for the Sensors Android application.
+Windows Bluetooth Low Energy (BLE) sensor simulator for the Sensors Android application (BTLESensors).
 
 Developed independently in the UK, the simulator allows users to test all four supported sensor types without purchasing or building physical sensor hardware.
 
 ## Downloads
 
-[Download the Windows BLE Simulator and PDF User Guide](https://github.com/RobertBond4/Sensors-BLE-Simulator/releases)
+[Download the latest Windows BLE Simulator](https://github.com/RobertBond4/Sensors-BLE-Simulator/releases/latest)
+
+[Previous releases and PDF User Guide](https://github.com/RobertBond4/Sensors-BLE-Simulator/releases)
 
 The Windows application is self-contained and does not require a separate .NET installation.
 
-## Android Application – Closed Testing
+## What's New in V1.0.1
 
-The Sensors Android application is currently available through Google Play closed testing.
+- Bluetooth device identity displayed within the Windows simulator.
+- Easier identification of the Windows computer in the Android Bluetooth device list.
+- Full simulation of all four supported sensor types retained.
 
-1. [Join the Sensors App Testers Google Group](https://groups.google.com/g/sensors-app-testers)
-2. [Become an Android tester](https://play.google.com/apps/testing/uk.co.robert.btlesensors)
-3. [Install the Sensors Android application](https://play.google.com/store/apps/details?id=uk.co.robert.btlesensors)
+## Android Application
 
-Please remain enrolled for at least 14 consecutive days, use the application regularly and provide feedback where possible.
+The BTLESensors Android application has successfully completed Google Play closed testing and has been granted production access.
+
+Public release is pending.
+
+[BTLESensors on Google Play](https://play.google.com/store/apps/details?id=uk.co.robert.btlesensors)
+
+The Android application also includes a built-in emulator mode, allowing users to explore all four sensor types without physical sensors, Bluetooth hardware or the Windows simulator.
+
+The Windows simulator provides an additional means of testing live Bluetooth communication.
 
 ## Supported Sensors
 
 - CaliPile infrared temperature
 - SHT3x temperature and relative humidity
-- MLX90640 32 × 24 thermal imaging
+- MLX90640 32 x 24 thermal imaging
 - Honeywell ABP2 pressure and temperature
 - Adjustable battery voltage for all four sensor types
 
@@ -33,7 +42,7 @@ Please remain enrolled for at least 14 consecutive days, use the application reg
 
 The following screenshots demonstrate live Bluetooth communication between the Windows simulator and the Sensors Android application.
 
-### MLX90640 – Thermal Imaging
+### MLX90640 - Thermal Imaging
 
 Adjustable background temperature, hot spot temperature and random thermal noise.
 
@@ -41,7 +50,7 @@ Adjustable background temperature, hot spot temperature and random thermal noise
 | :---: | :---: |
 | <img src="screenshots/IRGrid.png" width="550"> | <img src="screenshots/IRGrid%20Android.jpg" width="230"> |
 
-### CaliPile – Infrared Temperature
+### CaliPile - Infrared Temperature
 
 Independent adjustment of ambient and object temperatures with live graphical monitoring.
 
@@ -49,7 +58,7 @@ Independent adjustment of ambient and object temperatures with live graphical mo
 | :---: | :---: |
 | <img src="screenshots/IRTemperature.png" width="550"> | <img src="screenshots/ITTemp%20Adroid.jpg" width="230"> |
 
-### SHT3x – Temperature and Humidity
+### SHT3x - Temperature and Humidity
 
 Adjustable temperature and relative humidity, including simulated battery voltage monitoring.
 
@@ -57,7 +66,7 @@ Adjustable temperature and relative humidity, including simulated battery voltag
 | :---: | :---: |
 | <img src="screenshots/TempHumidity.png" width="550"> | <img src="screenshots/TempHimidity%20Android.jpg" width="230"> |
 
-### Honeywell ABP2 – Pressure and Temperature
+### Honeywell ABP2 - Pressure and Temperature
 
 Adjustable pressure, sensor rating and temperature, with pressure displayed in bar or PSI.
 
@@ -71,45 +80,50 @@ Adjustable pressure, sensor rating and temperature, with pressure displayed in b
 - Thermal image smoothing
 - Minimum and maximum temperature tracking
 - Date and time overlays
-- Thermal video recording with optional sound
+- Thermal MP4 video recording with optional sound
 - Live temperature, humidity and pressure charts
-- PDF and CSV data exports
+- PDF chart and CSV data exports
 - PNG thermal image exports
 - Multiple language support
 - Bluetooth LE device filtering
+- Portrait and landscape operation on phones and tablets
+- Built-in emulator for all four sensor types
+- Emulator recordings and exported files clearly identified as simulated data
 
 ## System Requirements
 
 - Windows 11 or compatible Windows 10, 64-bit
 - Bluetooth LE adapter supporting peripheral mode
 - Android phone or tablet running Android 8.0 or later
-- Sensors Android application
+- BTLESensors Android application
 
 No physical sensor hardware is required.
 
 ## Getting Started
 
 1. Download and extract the Windows simulator ZIP file.
-2. Run SensorSimulator.exe.
-3. Enable Bluetooth on both devices.
-4. Open the Sensors Android application.
-5. Select the Windows Bluetooth device.
-6. Select the required sensor type and start sampling.
-7. Adjust the simulator sliders to generate live sensor readings.
+2. Enable Bluetooth on both devices.
+3. Open the BTLESensors Android application.
+4. Run SensorSimulator.exe on the Windows computer.
+5. Note the Bluetooth device identity displayed in the Windows simulator.
+6. Locate and select the corresponding Windows Bluetooth device in the Android application.
+7. Select the required sensor type and start sampling.
+8. Adjust the simulator sliders to generate live sensor readings.
 
 The Android application settings allow scanning for all Bluetooth LE devices. There is no requirement to rename your Windows computer.
 
-Please refer to the PDF User Guide for detailed instructions.
+If the Windows simulator is not detected, ensure that the Android application is running before starting the Windows simulator.
+
+Please refer to the PDF User Guide for further instructions.
 
 ## Feedback and Support
 
-Bug reports, suggestions and testing feedback are welcome.
+Bug reports, suggestions and feedback are welcome.
 
-- [GitHub Issues](https://github.com/RobertBond4/Sensors-BLE-Simulator/issues)
-- [Sensors App Testers Google Group](https://groups.google.com/g/sensors-app-testers)
+[GitHub Issues](https://github.com/RobertBond4/Sensors-BLE-Simulator/issues)
 
 ## Copyright
 
-Copyright © 2026 Robert Bond. All rights reserved.
+Copyright (C) 2026 Robert Bond. All rights reserved.
 
 The Windows simulator is provided free of charge for testing and evaluation. Source code is not included.
