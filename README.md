@@ -22,7 +22,7 @@ The Windows application is self-contained and does not require a separate .NET i
 
 The BTLESensors Android application has successfully completed Google Play closed testing and has been granted production access.
 
-Public release is pending.
+Public release is current.
 
 [BTLESensors on Google Play](https://play.google.com/store/apps/details?id=uk.co.robert.btlesensors)
 
